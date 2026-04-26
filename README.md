@@ -33,19 +33,6 @@ npm run dev
 
 Open `http://localhost:3000`.
 
-## Demo Flow
-
-1. Submit a sample maintenance request.
-2. Review the AI triage result.
-3. Create a work order.
-4. Match a technician.
-5. Schedule the visit.
-6. Generate customer and technician notifications.
-
-## Demo Preparation
-
-Use [docs/DEMO_PREP.md](docs/DEMO_PREP.md) for the recording script, sample scenarios, and final submission checklist.
-
 ## Notes
 
 Calendar and Gmail services default to mock mode so the full workflow can be demonstrated before OAuth setup. Set real integration credentials later to replace the mock behavior.
